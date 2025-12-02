@@ -1,4 +1,6 @@
-## Hi there 👋
+# About Oreio
+
+This is a profile in progress...
 
 <!--
 **PrintOreio/PrintOreio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
